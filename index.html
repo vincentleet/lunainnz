@@ -243,7 +243,7 @@ const badge = s => s ? `<span class="badge ${STATUS[s][0]}">${s==='booked'?'✓ 
 
 /* ---------- DAYS ---------- */
 const DAYS = [
- {n:1, date:'Wed 2 Dec', short:'Arrive', title:'Touchdown and the drive south', base:'Rotorua', mode:'car', wx:{sky:'Sunny', icon:'sun', hi:21, lo:9, rain:1},
+ {n:1, date:'Wed 2 Dec', short:'Arrive', title:'Touchdown and the drive south', base:'Rotorua', mode:'car', wx:{sky:'Mostly sunny', icon:'sun', hi:21, lo:9, rain:5},
   parts:{
    Afternoon:[
     {t:'14:05', h:'Land in Auckland', s:'booked', dur:'QF143 from Sydney',
@@ -259,7 +259,7 @@ const DAYS = [
      f:{Start:'Redwoods i-SITE car park, Long Mile Rd', Bring:'Comfortable shoes'}, map:'Redwoods Whakarewarewa Forest Visitor Centre'}
    ]}},
 
- {n:2, date:'Thu 3 Dec', short:'Shire + market', title:'Geothermal, the Shire and the night market', base:'Rotorua', mode:'car', wx:{sky:'Partly sunny', icon:'partly', hi:23, lo:12, rain:1},
+ {n:2, date:'Thu 3 Dec', short:'Shire + market', title:'Geothermal, the Shire and the night market', base:'Rotorua', mode:'car', wx:{sky:'Partly cloudy', icon:'partly', hi:23, lo:12, rain:10},
   parts:{
    Morning:[
     {t:'09:15', h:'Drive south', dur:'~30 min'},
@@ -278,7 +278,7 @@ const DAYS = [
     {t:'19:30', h:'Rotorua Night Market', s:'free', dur:'Until 9pm', p:'Thursday nights only, so this is the one shot. Food trucks and stalls in the middle of Tutanekai Street. Dinner sorted.', f:{Note:'Weather permitting'}, map:'Tutanekai Street Rotorua'}
    ]}},
 
- {n:3, date:'Fri 4 Dec', short:'Gardens + luge', title:'Gardens, the luge and the farm', base:'Rotorua', mode:'car', wx:{sky:'Morning shower, then sunny', icon:'showers', hi:25, lo:12, rain:55},
+ {n:3, date:'Fri 4 Dec', short:'Gardens + luge', title:'Gardens, the luge and the farm', base:'Rotorua', mode:'car', wx:{sky:'Mostly sunny', icon:'sun', hi:24, lo:13, rain:10},
   parts:{
    Morning:[
     {t:'09:00', h:'Government Gardens', s:'free', dur:'~2 hrs', p:'A slow walk through the middle of Rotorua, all free and all flat. Start in front of the Tudor-style bath house in Government Gardens, wander past the croquet and bowling greens, then follow the lakeside boardwalk out to Sulphur Point, where the water steams and turns milky white among the black swans. Loop back along the lakefront and grab a coffee on Eat Streat.',
@@ -299,7 +299,7 @@ const DAYS = [
     {t:'21:20', h:'Redwoods', s:'booked', dur:'~45 min', cost:[65,null,''], map:'Redwoods Rotorua'}
    ]}},
 
- {n:4, date:'Sat 5 Dec', short:'Bay of Plenty', title:'A waterfall, a mystery and Ōhope Beach', base:'Rotorua', mode:'car', wx:{sky:'Cloud and sunshine', icon:'partly', hi:26, lo:14, rain:1},
+ {n:4, date:'Sat 5 Dec', short:'Bay of Plenty', title:'A waterfall, a mystery and Ōhope Beach', base:'Rotorua', mode:'car', wx:{sky:'Partly cloudy', icon:'partly', hi:24, lo:13, rain:10},
   parts:{
    Morning:[
     {t:'08:10', h:'Leave Rotorua for Kawerau', dur:'~50 min'},
@@ -412,7 +412,7 @@ function planned(){
   return t;
 }
 
-const WX_ASOF = 'AccuWeather, 1 Dec';
+const WX_ASOF = 'forecast, 1 Dec';
 const TYPICAL = {Rotorua:'Typically about 21° by day, 10° at night', Auckland:'Typically about 22° by day, 15° at night'};
 const SUN='<g class="sun"><circle cx="12" cy="12" r="4.2"/><g stroke-width="2" stroke-linecap="round" fill="none"><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></g></g>';
 const SUN_SM='<g class="sun"><circle cx="8.5" cy="8.5" r="3.4"/><g stroke-width="1.8" stroke-linecap="round" fill="none"><path d="M8.5 1.8v1.6M1.8 8.5h1.6M3.8 3.8l1.1 1.1M13.2 3.8l-1.1 1.1"/></g></g>';
