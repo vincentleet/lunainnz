@@ -259,11 +259,16 @@ const DAYS = [
      f:{Start:'Redwoods i-SITE car park, Long Mile Rd', Bring:'Comfortable shoes'}, map:'Redwoods Whakarewarewa Forest Visitor Centre'}
    ]}},
 
- {n:2, date:'Thu 3 Dec', short:'Shire + market', title:'Geothermal, the Shire and the night market', base:'Rotorua', mode:'car', wx:{sky:'Partly cloudy', icon:'partly', hi:23, lo:12, rain:10},
+ {n:2, date:'Thu 3 Dec', short:'Geyser + Shire', title:'Wai-O-Tapu, the Shire and the night market', base:'Rotorua', mode:'car', wx:{sky:'Partly cloudy', icon:'partly', hi:23, lo:12, rain:10},
   parts:{
    Morning:[
-    {t:'09:15', h:'Drive south', dur:'~30 min'},
-    {t:'09:45', h:'Geothermal', s:'walk', dur:'~3 hrs', cost:[47,null,'']}
+    {t:'09:05', h:'Drive to Wai-O-Tapu', dur:'~30 min', p:'31 km south on SH5 towards Taupō, then left onto Waiotapu Loop Road to the Visitor Centre.'},
+    {t:'09:35', h:'Lady Knox Geyser', s:'walk', dur:'~1 hr', cost:[47,null,'Wai-O-Tapu entry, includes the geyser'],
+     p:'Tickets at the Wai-O-Tapu Visitor Centre by 9:45am, then a 2-minute drive to the geyser arena. At 10:15am a guide sets her off and she shoots 10 to 20 metres into the air.',
+     f:{'Erupts':'10:15am daily','Pay':'Card or EFTPOS only'}, map:'Lady Knox Geyser'},
+    {t:'10:50', h:'Wai-O-Tapu Thermal Wonderland', s:'walk', dur:'~2 hrs',
+     p:'Back to the Visitor Centre, same ticket. About 90 minutes around the full loop: the orange-rimmed Champagne Pool, Artist\'s Palette and the fluoro-green Devil\'s Bath.',
+     f:{Wear:'Sturdy shoes, no jandals'}, map:'Wai-O-Tapu Thermal Wonderland'}
    ],
    Afternoon:[
     {t:'12:45', h:'Mud pool', s:'free', dur:'15 min', p:'Two minutes down the road. A big pool of grey mud plopping and burping. Free, roadside.', map:'Waiotapu Mud Pools'},
@@ -594,7 +599,7 @@ function travel(){
       <thead><tr><th>Day</th><th>Leg</th><th>Time</th></tr></thead>
       <tbody>
         <tr><td>Wed 2</td><td>Auckland Airport → Rotorua</td><td class="num">~3 hrs</td></tr>
-        <tr><td>Thu 3</td><td>Rotorua → Geothermal → Hobbiton → Rotorua</td><td class="num">~3 hrs total</td></tr>
+        <tr><td>Thu 3</td><td>Rotorua → Wai-O-Tapu → Hobbiton → Rotorua</td><td class="num">~3 hrs total</td></tr>
         <tr><td>Sat 5</td><td>Rotorua → Kawerau → Tarawera Falls → Whakatāne / Ōhope</td><td class="num">~2 hrs</td></tr>
         <tr><td>Sat 5</td><td>Ōhope → Rotorua</td><td class="num">~1 hr 15 min</td></tr>
         <tr><td>Sun 6</td><td>Rotorua → Blue Spring, Putaruru</td><td class="num">~1 hr</td></tr>
